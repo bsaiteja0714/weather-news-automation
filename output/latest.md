@@ -1,6 +1,6 @@
 # 🌍 Smart Daily Report
 
-📅 2026-11-27
+📅 2026-11-28
 
 ## 🌦️ Weather
 
@@ -9,12 +9,12 @@
 
 ## 📰 Tech News
 
-* Flight Centre (ASX:FLT): How Is the ASX 200 Travel Group Responding to a Data Incident? - Kalkine Media
-* Visa and NBX plan stablecoin-linked payment card
-* First Graphene Secures Unanimous Approval on All 2026 AGM Resolutions, Including Special Resolution 3 - Kalkine Media
-* In 1984, Seiko put a 2,000-character computer on your wrist; entering notes required a separate controller or optional keyboard
-* Samsung Messages could soon find, send, and forward texts for you
+* EU child-safety plan would make social platforms prove their services are safe
+* Chamath Palihapitiya Warns AI’s ‘Alien Mathematics’ Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis
+* NY State Senate Majority Leader Andrea Stewart-Cousins Dies: Leaders React
+* El COO de Shoulder Innovations Inc vende 15.400 dólares en acciones
+* Sole Salvation Gets a Major Demo 2.0 Update With New Gameplay Footage
 
 ## 📊 Insights
 
-* No strong trend (0 mentions)
+* No strong trend (1 mentions)
