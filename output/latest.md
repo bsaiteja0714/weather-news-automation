@@ -1,19 +1,19 @@
 # 🌍 Smart Daily Report
 
-📅 2026-11-28
+📅 2026-11-29
 
 ## 🌦️ Weather
 
-* 27.17°C, mist
+* 25.48°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* EU child-safety plan would make social platforms prove their services are safe
-* Chamath Palihapitiya Warns AI’s ‘Alien Mathematics’ Could Break Bitcoin As AI Tackles 167-Year-Old Riemann Hypothesis
-* NY State Senate Majority Leader Andrea Stewart-Cousins Dies: Leaders React
-* El COO de Shoulder Innovations Inc vende 15.400 dólares en acciones
-* Sole Salvation Gets a Major Demo 2.0 Update With New Gameplay Footage
+* Critical SQL injection flaw found in DIGIT e-government platform, The Register reports
+* S&P 500 (SPX) | Expansion Recovering, Testing Resistance
+* PIA eyes largest-ever aircraft order with plan to acquire 50 planes
+* Pocforge Publishes A 2027 VAPT Provider Shortlist For India And Global Buyers
+* Auburn beats No. 6 Alabama 30-23 and potentially knocks the Crimson Tide out of the CFP
 
 ## 📊 Insights
 
