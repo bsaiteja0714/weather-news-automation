@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-02
+📅 2026-12-03
 
 ## 🌦️ Weather
 
-* 29.8°C, moderate rain
+* 29.48°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* This Free App Tells You How Many Times You've Unfolded Your iPhone Duo In A Day
-* Anthropic Just Released the Results That Had the Cybersecurity World Sweating Bullets
-* Did the New York Times Just Accidentally Publish an AI-Generated Article?
-* Beat the Winter Temps With Walmart’s Portable Space Heater, Now on Sale for 57% Off
-* CoreWeave at UBS tech conference: margins rise, valuation gap lingers
+* A Global Pledge to Combat the Environmental Impact of AI Has Attracted Only 11 Countries
+* ‘Love & Hip Hop’ star Sidney Starr offered plea deal with 10 years in prison in child sex case
+* Nvidia CEO Jensen Huang concedes AI chips being smuggled to China
+* ty 1.0: a fast Python type checker and language server
+* Part 5: Automated Agent Evaluation and Regression Testing for MCP Tool Services
 
 ## 📊 Insights
 
-* No strong trend (1 mentions)
+* No strong trend (2 mentions)
