@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-03
+📅 2026-12-04
 
 ## 🌦️ Weather
 
-* 29.48°C, scattered clouds
+* 27.18°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* A Global Pledge to Combat the Environmental Impact of AI Has Attracted Only 11 Countries
-* ‘Love & Hip Hop’ star Sidney Starr offered plea deal with 10 years in prison in child sex case
-* Nvidia CEO Jensen Huang concedes AI chips being smuggled to China
-* ty 1.0: a fast Python type checker and language server
-* Part 5: Automated Agent Evaluation and Regression Testing for MCP Tool Services
+* KT&G Launches LOOP Nicotine Pouches at Incheon International Airport Duty-Free Stores
+* BYD targets Rolls-Royce with electric limo which swims
+* Catapult Sports (ASX:CAT): ASX 200 Sports Tech Group Clears an Escrow Milestone - Kalkine Media
+* Bluestar 7.3.6
+* Woolworths' database with info on millions of customers hacked
 
 ## 📊 Insights
 
-* No strong trend (2 mentions)
+* No strong trend (1 mentions)
