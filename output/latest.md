@@ -1,19 +1,19 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-09
+📅 2026-12-11
 
 ## 🌦️ Weather
 
-* 23.87°C, mist
+* 23.06°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Trio of leading architects blast London’s housing model
-* Ghana's Economy Expands 6.9% in Third Quarter from Year Ago
-* Bitwig Studio 6.2 beta arrives
-* Miraclon expands flexo platemaking certification
-* Leonardo DRS Picked to Build Turbine Generators for US Nuclear Warships
+* Denver company has new technology that lets parents track teen drivers, but is it helicopter parenting?
+* Illinois State Payment System Offline Due to Suspicious Server Activity
+* A popular JSON parser silently drops valid data. Here's a drop-in fix.
+* Betting on two or three rate hikes next year 'is probably the right thing', says Roger Ferguson
+* How to hire an app developer without getting scammed
 
 ## 📊 Insights
 
