@@ -1,19 +1,19 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-12
+📅 2026-12-13
 
 ## 🌦️ Weather
 
-* 23.57°C, mist
+* 24.18°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Bastar: Biometric Verification Of CTET Candidates #Gallery
-* Swiss energy firms join forces to tackle cyber threats
-* Alibaba's Qwen team unveils an AI model that generates images, animation, and sound as code
-* Invest Qatar and High Tech NL partner to strengthen investment and innovation ties
-* American Airlines is Seriously Considering An Order For Airbus A350s in Massive Blow For Boeing
+* Lucknow manufactured BrahMos trembled Pakistan during Op Sindoor: Adityanath
+* Math professor calls OpenAI's new extended Riemann hypothesis proof "a psychedelic dream conjured up by a superhuman AI"
+* People tricked AI agents into approving fake refunds 2,087 times (and some scenarios still sit at zero)
+* Mahama announces 100 new STC buses, orders review of transport fares
+* The January ‘hack’ to SAVE up to 30% on your holiday with foreign breaks from just £165
 
 ## 📊 Insights
 
