@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-16
+📅 2026-12-17
 
 ## 🌦️ Weather
 
-* 25.4°C, mist
+* 26.1°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* The physical AI hardware stack: sensors, compute and data collection, and who supplies each layer
-* Watch Out! Now Coding Agents are Under Cyberattack
-* Nvidia CEO Huang acknowledged more affairs with foreigners, sources say
-* AI memory boom could peak as supply growth drives 2028 price decline
-* Canadian founder relocates startup from Singapore to HK, praises strong tech backing
+* Born for Passion, Built to Outpace: ZHITAI and ZXMOTO Announce Global Strategic Partnership
+* Kintone Unveils New Global Logo, Unifying Its Global Brand Identity
+* ProHance named Vendor Partner of the Year at HIMAP Awards 2026
+* SpiceJet loses flying rights; US group shows interest
+* The Future of Long-Haul Aviation: Why Smaller Aircraft Could Transform Global Air Travel
 
 ## 📊 Insights
 
-* AI is trending (4 mentions)
+* No strong trend (2 mentions)
