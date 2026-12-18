@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-17
+📅 2026-12-18
 
 ## 🌦️ Weather
 
-* 26.1°C, mist
+* 27.19°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Born for Passion, Built to Outpace: ZHITAI and ZXMOTO Announce Global Strategic Partnership
-* Kintone Unveils New Global Logo, Unifying Its Global Brand Identity
-* ProHance named Vendor Partner of the Year at HIMAP Awards 2026
-* SpiceJet loses flying rights; US group shows interest
-* The Future of Long-Haul Aviation: Why Smaller Aircraft Could Transform Global Air Travel
+* Analysis: Ban on Chinese cars makes US auto market envy of the world
+* Analysis: Ban on Chinese cars makes US auto market envy of the world
+* Analysis: Ban on Chinese cars makes US auto market envy of the world
+* Analysis: Ban on Chinese cars makes US auto market envy of the world
+* NCCIA holds cybercrime awareness lecture in university
 
 ## 📊 Insights
 
-* No strong trend (2 mentions)
+* No strong trend (0 mentions)
