@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-21
+📅 2026-12-22
 
 ## 🌦️ Weather
 
-* 25.82°C, mist
+* 26.4°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Koo Kwang-mo, Chairman and CEO of LG Corp.: "The AI Era Is the Moment We Have Been Preparing For and an Opportunity We Must Seize"
-* Koo Kwang-mo, Chairman and CEO of LG Corp.: “The AI Era Is the Moment We Have Been Preparing For and an Opportunity We Must Seize”
-* Koo Kwang-mo, Chairman and CEO of LG Corp.: "The AI Era Is the Moment We Have Been Preparing For and an Opportunity We Must Seize"
-* Koo Kwang-mo, Chairman and CEO of LG Corp.: "The AI Era Is the Moment We Have Been Preparing For and an Opportunity We Must Seize"
-* Koo Kwang-mo, Chairman and CEO of LG Corp.: "The AI Era Is the Moment We Have Been Preparing For and an Opportunity We Must Seize"
+* Battle brews over spending Meta's $16.8 billion settlement
+* A Google team admitted AI answers are cutting clicks to websites, then deleted the post
+* N Chandrasekaran to continue as Tata Sons director until annual general meeting
+* Extracting invoice line items from a borderless PDF table into JSON (and where it breaks)
+* 'An insane gamble': Google researcher quits, citing danger of AI race
 
 ## 📊 Insights
 
-* AI is trending (5 mentions)
+* No strong trend (2 mentions)
