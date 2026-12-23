@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-22
+📅 2026-12-23
 
 ## 🌦️ Weather
 
-* 26.4°C, mist
+* 26.09°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Battle brews over spending Meta's $16.8 billion settlement
-* A Google team admitted AI answers are cutting clicks to websites, then deleted the post
-* N Chandrasekaran to continue as Tata Sons director until annual general meeting
-* Extracting invoice line items from a borderless PDF table into JSON (and where it breaks)
-* 'An insane gamble': Google researcher quits, citing danger of AI race
+* PJM Watchdog Demands Immediate Freeze on Data Center Grid Connections After 16.3 GW Shortfall
+* Self-Host Vibe-Trading: An AI Trading Research Agent You Can Actually Audit
+* GPSC and MBK team up for mall cooling systems to cut costs by 10-20%
+* Killeen police to launch Drone as First Responder program in January
+* Report says India needs China, EU-type digital record for EV batteries
 
 ## 📊 Insights
 
-* No strong trend (2 mentions)
+* No strong trend (1 mentions)
