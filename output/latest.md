@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-23
+📅 2026-12-24
 
 ## 🌦️ Weather
 
-* 26.09°C, mist
+* 26.67°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* PJM Watchdog Demands Immediate Freeze on Data Center Grid Connections After 16.3 GW Shortfall
-* Self-Host Vibe-Trading: An AI Trading Research Agent You Can Actually Audit
-* GPSC and MBK team up for mall cooling systems to cut costs by 10-20%
-* Killeen police to launch Drone as First Responder program in January
-* Report says India needs China, EU-type digital record for EV batteries
+* Geyser on for 10 minutes or an hour: What makes a difference to your electricity bill?
+* A ‘nicotine patch’ for shopping addicts: The online outlet where checkout always costs zero - Ynetnews
+* WSJ: Anthropic, Meta and Microsoft turn to Canada for data centers as local opposition grows
+* Sam Altman calls for dual-mandate federal AI agency as models surpass humans in key areas
+* Budget-oriented smartphone with 120 Hz display and microSD expansion detailed ahead of launch
 
 ## 📊 Insights
 
-* No strong trend (1 mentions)
+* No strong trend (2 mentions)
