@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-26
+📅 2026-12-27
 
 ## 🌦️ Weather
 
-* 26.99°C, scattered clouds
+* 26.91°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* 'Hope you're enjoying some quiet time': Sundar Pichai rings in Christmas with special message and Google's 2026 Doodle
-* SMK Jalan Arang LED screen installation 95 per cent complete, on track for 2027 school year
-* Asus lists ROG G1000 Edition 20 gaming PC with Ryzen 9 9950X3D2, RTX 5090 & holographic fans
-* Drone Attack On Police Checkpoint In Orakzai Injures One Policeman, Two Labourers
-* ADC in complete disarray after court ruling, Keyamo claims
+* Unit 42 Alert: 531 Poisoned /index.md Sites and Two Real Defenses for AI Coding Agents
+* How to Build a SaaS Product: Early Decisions
+* The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals
+* AI-Assisted Code Debugging: From Interview Preparation to a Repeatable Engineering Process
+* Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029
 
 ## 📊 Insights
 
-* AI is trending (3 mentions)
+* No strong trend (2 mentions)
