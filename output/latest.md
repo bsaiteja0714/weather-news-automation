@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-27
+📅 2026-12-28
 
 ## 🌦️ Weather
 
-* 26.91°C, scattered clouds
+* 27.39°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* Unit 42 Alert: 531 Poisoned /index.md Sites and Two Real Defenses for AI Coding Agents
-* How to Build a SaaS Product: Early Decisions
-* The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals
-* AI-Assisted Code Debugging: From Interview Preparation to a Repeatable Engineering Process
-* Today’s NYT Strands Hints, Spangram and Answers for Sunday, Dec. 27, #1029
+* Shenwan Hongyuan Initiates Coverage on GNMI (6616.HK) with an "Outperform" Rating, Sees Global Surface Performance Materials Platform Entering the Integration Payoff Phase
+* Shenwan Hongyuan Initiates Coverage on GNMI (6616.HK) with an "Outperform" Rating, Sees Global Surface Performance Materials Platform Entering the Integration Payoff Phase
+* Nikke PC Launcher Fixed After Second Security Scare in Two Months - BigGo Finance
+* Architecting a Reusable 6 kB Multi-SKU Pricing & Gravure Crossover Widget Across 16 Next.js 15 SSG Routes
+* Human-in-the-loop design patterns for AI systems
 
 ## 📊 Insights
 
-* No strong trend (2 mentions)
+* No strong trend (1 mentions)
