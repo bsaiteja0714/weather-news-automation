@@ -1,19 +1,19 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-29
+📅 2026-12-30
 
 ## 🌦️ Weather
 
-* 25.88°C, moderate rain
+* 27.02°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* No forms, no follow-ups: How Abu Dhabi's TAMM is transforming government services
-* Aurizon (ASX:AZJ): ASX 100 Rail Freight Group Receives a QCA Approval - Kalkine Media
-* Ride-hailing apps to get common base rules, faster licences
-* Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One
-* Data centre firms assure banks can meet January 2027 CBN deadline
+* New year, new rules: Wisconsin real estate agents must disclose AI-altered photos
+* Digital payment services hit by disruption across Pakistan
+* North Korea stole record $7 billion in cryptocurrency in 2026: Seoul
+* Huawei’s ‘Signals of Change’: How to Keep a Crowd Connected
+* CurveBeam AI (ASX:CVB) Receives China Partner Funding - Kalkine Media
 
 ## 📊 Insights
 
