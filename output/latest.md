@@ -1,19 +1,19 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-30
+📅 2026-12-31
 
 ## 🌦️ Weather
 
-* 27.02°C, scattered clouds
+* 26.71°C, scattered clouds
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* New year, new rules: Wisconsin real estate agents must disclose AI-altered photos
-* Digital payment services hit by disruption across Pakistan
-* North Korea stole record $7 billion in cryptocurrency in 2026: Seoul
-* Huawei’s ‘Signals of Change’: How to Keep a Crowd Connected
-* CurveBeam AI (ASX:CVB) Receives China Partner Funding - Kalkine Media
+* 2027 Tech Trends: Here what to expect in the new year
+* TATA Elxsi Wins ₹4.79 Crore Contract To Build Life-Size TEJAS MK-2 Fighter Model For Aero India 2027
+* Starlink, Jio Satellite And OneWeb Clear Security Checks, Await Spectrum Allocation
+* LITTLE ROCK 90, STETSON 88, OT
+* University of Arizona students raise concerns as systems remain shut down
 
 ## 📊 Insights
 
