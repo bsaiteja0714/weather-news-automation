@@ -1,20 +1,20 @@
 # 🌍 Smart Daily Report
 
-📅 2026-12-31
+📅 2027-01-01
 
 ## 🌦️ Weather
 
-* 26.71°C, scattered clouds
+* 26.41°C, mist
   👉 Insight: Moderate weather
 
 ## 📰 Tech News
 
-* 2027 Tech Trends: Here what to expect in the new year
-* TATA Elxsi Wins ₹4.79 Crore Contract To Build Life-Size TEJAS MK-2 Fighter Model For Aero India 2027
-* Starlink, Jio Satellite And OneWeb Clear Security Checks, Await Spectrum Allocation
-* LITTLE ROCK 90, STETSON 88, OT
-* University of Arizona students raise concerns as systems remain shut down
+* Who Makes Apple iPhones And Where Are They Manufactured?
+* Tanesco Successfully Implements Nationwide Connect Power, Cook With Electricity Program
+* New Year 2027: दणक्यात करा नवीन वर्षाच स्वागत! सोशल मीडियावर अपलोड करा व्हायरल AI फोटो... वापरा हे प्रॉम्प्ट्स
+* Trump Raises Canadian Auto Tariffs To 35 Pc
+* Unauthorized Access to Plaud AI App Users’ Audio Recordings Disclosed
 
 ## 📊 Insights
 
-* No strong trend (2 mentions)
+* AI is trending (3 mentions)
